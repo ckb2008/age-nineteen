@@ -14,5 +14,5 @@
   chapter-start: "page", // 每章另起一页
 )
 
-// #include "chapters/chapter01.typ"
+#include "chapters/chapter01.typ"
 // #include "chapters/chapter02.typ"
